@@ -1,0 +1,20 @@
+[package]
+name = "stackpy"
+version = "0.1.0"
+edition = "2021"
+description = "StackPy Python bindings using PyO3 + Maturin"
+license = "MIT"
+authors = ["Yusee Habibu yusee201520@gmail.com"]
+repository = "https://github.com/YuseeProgrammer/stackpy"
+
+[lib]
+name = "stackpy"
+crate-type = ["cdylib"]
+
+[dependencies]
+pyo3 = { version = "0.20", features = ["extension-module"] }
+tokio = { version = "1", features = ["full"] }
+stackpy-core = { path = "../stackpy-core" }
+
+[package.metadata.maturin]
+name = "stackpy"

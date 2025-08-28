@@ -1,0 +1,10 @@
+C:\Users\Yusee Habibu\PythonProjects\Libs\stackpy\stackpy-core\target\debug\deps\libglobset-450b3032dfafeb91.rmeta: C:\Users\Yusee\ Habibu\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\globset-0.4.16\src\lib.rs C:\Users\Yusee\ Habibu\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\globset-0.4.16\src\fnv.rs C:\Users\Yusee\ Habibu\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\globset-0.4.16\src\glob.rs C:\Users\Yusee\ Habibu\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\globset-0.4.16\src\pathutil.rs
+
+C:\Users\Yusee Habibu\PythonProjects\Libs\stackpy\stackpy-core\target\debug\deps\libglobset-450b3032dfafeb91.rlib: C:\Users\Yusee\ Habibu\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\globset-0.4.16\src\lib.rs C:\Users\Yusee\ Habibu\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\globset-0.4.16\src\fnv.rs C:\Users\Yusee\ Habibu\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\globset-0.4.16\src\glob.rs C:\Users\Yusee\ Habibu\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\globset-0.4.16\src\pathutil.rs
+
+C:\Users\Yusee Habibu\PythonProjects\Libs\stackpy\stackpy-core\target\debug\deps\globset-450b3032dfafeb91.d: C:\Users\Yusee\ Habibu\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\globset-0.4.16\src\lib.rs C:\Users\Yusee\ Habibu\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\globset-0.4.16\src\fnv.rs C:\Users\Yusee\ Habibu\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\globset-0.4.16\src\glob.rs C:\Users\Yusee\ Habibu\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\globset-0.4.16\src\pathutil.rs
+
+C:\Users\Yusee\ Habibu\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\globset-0.4.16\src\lib.rs:
+C:\Users\Yusee\ Habibu\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\globset-0.4.16\src\fnv.rs:
+C:\Users\Yusee\ Habibu\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\globset-0.4.16\src\glob.rs:
+C:\Users\Yusee\ Habibu\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\globset-0.4.16\src\pathutil.rs:

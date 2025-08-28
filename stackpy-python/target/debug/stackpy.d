@@ -1,0 +1,1 @@
+C:\Users\Yusee\ Habibu\PythonProjects\Libs\stackpy\stackpy-python\target\debug\stackpy.dll: C:\Users\Yusee\ Habibu\PythonProjects\Libs\stackpy\stackpy-core\src\lib.rs C:\Users\Yusee\ Habibu\PythonProjects\Libs\stackpy\stackpy-python\src\lib.rs
